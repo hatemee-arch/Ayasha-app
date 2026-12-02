@@ -1,0 +1,6 @@
+{
+  "appId": "com.ayasha.app",
+  "appName": "Ayasha",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
